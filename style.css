@@ -1,0 +1,86 @@
+body {
+    background-color: #f3f4f9;
+}
+
+.title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 600;
+    padding:30px;
+}
+
+#what_is_picked {
+    margin: auto;
+    font-size: 16rem;
+    text-align: center;
+    border-radius: 25px;
+    background-color: #fff;
+    width: calc(100% - 200px);
+    border: 5px solid #444444;
+    min-height: 400px;
+    padding:25px;
+    box-shadow: 5px 5px 0 #444;
+}
+
+#game_wrapper{
+    width:100%;
+    padding-top:50px;
+    display: flex;
+}
+
+.btn {
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 3rem;
+    margin: 2rem;
+    border: 5px solid #444444;
+    color: #fff;
+    box-shadow: 5px 5px 0 #444;
+    cursor: pointer;
+}
+
+.btn:hover {
+    filter: brightness(1.2);
+}
+
+.green {
+    background: #468463;
+}
+
+.red {
+    background: #aa4545;
+}
+
+.btn_wrapper {
+    text-align: center;
+}
+
+.item {
+    width:50%
+}
+
+#picked_list{
+    border-radius: 25px;
+    width:calc(100% - 50px);
+    min-height: 600px;
+    border: 5px solid #444444;
+    background: linear-gradient(135deg, rgba(21,177,126,1) 0%, rgba(27,156,205,1) 48%, rgba(255,82,178,1) 100%);
+    box-shadow: 5px 5px 0 #444;
+}
+
+.picked_item_wrapper{
+    display:flex;
+    width:100%
+}
+
+.picked_item {
+    width: 25%;
+    height: 125px;
+    border-radius: 10px;
+    background-color: #fff;
+    margin: 15px;
+    font-size: 3rem;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
